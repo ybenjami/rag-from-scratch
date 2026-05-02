@@ -1,0 +1,10 @@
+```
+flowchart TD
+    A[Document] --> B[Split into chunks]
+    B --> C[Create embeddings]
+    C --> D[Store vectors]
+    E[User question] --> F[Create question embedding]
+    F --> G[Find similar chunks]
+    D --> G
+    G --> H[Send context + question to LLM]
+    H --> I[Answer]

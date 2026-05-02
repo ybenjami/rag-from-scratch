@@ -1,0 +1,5 @@
+Aionic is a digital services company focused on composable architecture,
+Contentful implementations, AI enablement, and custom product engineering.
+
+The company helps clients modernize digital platforms, improve integrations,
+and prepare for AI-driven customer experiences.
